@@ -1,1 +1,5 @@
 data/creditcard.csv
+data/creditcard.csv
+venv/
+__pycache__/
+*.pyc
